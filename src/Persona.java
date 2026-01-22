@@ -5,4 +5,9 @@ public class Persona {
         this.edad = edad;
         this.nombre = nombre;
     }
+
+    @Override
+    public String toString() {
+        return nombre+" "+edad;
+    }
 }
